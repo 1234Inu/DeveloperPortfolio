@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inesh Tandon — Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      background-color: #f8fafc;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 40px 36px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+    }
+    header {
+      border-bottom: 3px solid #1e3a5f;
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #0f172a;
+      margin-bottom: 6px;
+    }
+    header .subtitle {
+      font-size: 1.05rem;
+      color: #475569;
+      font-weight: 500;
+    }
+    section {
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      color: #1e3a5f;
+      border-left: 4px solid #1e3a5f;
+      padding-left: 10px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #334155;
+      margin-bottom: 10px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badge {
+      background-color: #1e3a5f;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      background: #f8fafc;
+    }
+    .card h3 {
+      font-size: 1.08rem;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 0.94rem;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: #1e3a5f;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .btn:hover {
+      background: #0f2942;
+    }
+    .contact-list {
+      list-style: none;
+    }
+    .contact-list li {
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+    .contact-list a {
+      color: #1e3a5f;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-list a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 0.85rem;
+      color: #64748b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Inesh Tandon</h1>
+      <p class="subtitle">
+        BCA (Cybersecurity) &bull; K.R. Mangalam University, Gurugram &bull; Batch 2026&ndash;2029
+      </p>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I am a first-year BCA (Cybersecurity) student at the School of Engineering &amp; Technology (SOET),
+        K.R. Mangalam University, focused on Linux system administration, defensive networking, and
+        command-line automation. I enjoy building practical Python and Bash utilities for system
+        auditing and REST API integration while progressing along my cybersecurity track.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="badges">
+        <span class="badge">Python</span>
+        <span class="badge">Bash / Shell Scripting</span>
+        <span class="badge">Kali Linux</span>
+        <span class="badge">Git &amp; GitHub</span>
+        <span class="badge">REST APIs (curl &amp; jq)</span>
+        <span class="badge">HTML5 &amp; CSS3</span>
+        <span class="badge">Markdown</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>DeveloperPortfolio (Capstone)</h3>
+          <p>
+            End-to-end developer ecosystem portfolio featuring Linux hardware profiling,
+            Bash automation scripts (<code>sysinfo.sh</code>, <code>backup.sh</code>),
+            REST API data pipelines, technical resume, and a 6-semester cybersecurity roadmap.
+          </p>
+          <a class="btn" href="https://github.com/1234Inu/DeveloperPortfolio" target="_blank" rel="noopener">
+            View on GitHub
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>CSE103 Lab 3 &mdash; Git &amp; API Suite</h3>
+          <p>
+            Version-control and API interaction repository demonstrating Conventional Commits,
+            branch merges, conflict resolution, and structured JSON querying with Postman and jq.
+          </p>
+          <a class="btn" href="https://github.com/1234Inu/cse103-lab-LAB3" target="_blank" rel="noopener">
+            View on GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li><strong>GitHub:</strong> <a href="https://github.com/1234Inu" target="_blank" rel="noopener">https://github.com/1234Inu</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/inesh-tandon-8a4091430/" target="_blank" rel="noopener">https://www.linkedin.com/in/inesh-tandon-8a4091430/</a></li>
+        <li><strong>Email:</strong> <a href="mailto:tandoninesh@gmail.com">tandoninesh@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      Built with HTML &amp; CSS &bull; Hosted on GitHub Pages &bull; Inesh Tandon (Roll No: 2601660052)
+    </footer>
+  </div>
+</body>
+</html>
