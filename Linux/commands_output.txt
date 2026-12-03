@@ -1,0 +1,74 @@
+=== ls -la ~ ===
+total 236
+drwx------ 24 kali kali  4096 Dec  3 13:33 .
+drwxr-xr-x  7 root root  4096 Nov 25 02:32 ..
+-rw-r--r--  1 kali kali   220 Jun 16 10:30 .bash_logout
+-rw-r--r--  1 kali kali  5578 Jun 16 10:30 .bashrc
+-rw-r--r--  1 kali kali  3526 Jun 16 10:30 .bashrc.original
+drwxrwxr-x 13 kali kali  4096 Dec  2 14:54 .cache
+drwxr-xr-x 18 kali kali  4096 Dec  2 14:46 .config
+drwxrwxr-x  2 kali kali  4096 Nov  7 13:46 cse103_backups
+drwxrwxr-x  4 kali kali  4096 Nov 11 13:47 cse103_lab
+drwxr-xr-x  2 kali kali  4096 Dec  3 13:29 Desktop
+drwxrwxr-x  3 kali kali  4096 Nov 29 14:14 developer-portfolio
+drwxrwxr-x  8 kali kali  4096 Dec  3 13:34 DeveloperPortfolio
+-rw-r--r--  1 kali kali    35 Sep 21 13:54 .dmrc
+drwxr-xr-x  2 kali kali  4096 Sep 21 13:54 Documents
+drwxr-xr-x  8 kali kali  4096 Dec  3 13:31 Downloads
+-rw-r--r--  1 kali kali 11759 Jun 16 10:30 .face
+lrwxrwxrwx  1 kali root     5 Jun 16 10:30 .face.icon -> .face
+-rw-rw-r--  1 kali kali    88 Nov 12 14:06 .gitconfig
+drwx------  3 kali kali  4096 Sep 21 13:54 .gnupg
+-rw-rw-r--  1 kali kali   195 Nov  3 10:17 hardening_report.txt
+-rw-------  1 kali kali     0 Sep 21 13:54 .ICEauthority
+drwxr-xr-x  3 kali kali  4096 Jun 16 10:30 .java
+drwxr-xr-x  5 kali kali  4096 Sep 21 13:54 .local
+drwxrwxr-x  2 kali kali  4096 Sep 30 15:47 .localxpose
+drwx------  5 kali kali  4096 Sep 21 15:03 .mozilla
+drwxr-xr-x  2 kali kali  4096 Sep 21 13:54 Music
+drwxr-xr-x  2 kali kali  4096 Nov 10 14:17 Pictures
+-rw-r--r--  1 kali kali   807 Jun 16 10:30 .profile
+drwxr-xr-x  2 kali kali  4096 Sep 21 13:54 Projects
+-rw-rw-r--  1 kali kali    18 Nov 18 12:29 scan-tool-setup.exe
+drwx------  3 kali kali  4096 Dec  1 13:42 .ssh
+-rw-r--r--  1 kali kali     0 Oct  6 00:18 .sudo_as_admin_successful
+drwxr-xr-x  2 kali kali  4096 Sep 21 13:54 Templates
+drwxrwxr-x  2 kali kali  4096 Dec  1 15:00 tls_lab
+drwxr-xr-x  2 kali kali  4096 Sep 21 13:54 Videos
+-rw-------  1 kali kali  1272 Nov 29 14:48 .viminfo
+-rw-------  1 kali kali    49 Nov 17 12:02 .Xauthority
+-rw-------  1 kali kali 10249 Dec  3 13:26 .xsession-errors
+-rw-------  1 kali kali  9108 Nov 17 12:01 .xsession-errors.old
+drwxrwxr-x  8 kali kali  4096 Sep 21 15:12 zphisher
+-rw-r--r--  1 kali kali   336 Jun 16 10:30 .zprofile
+-rw-------  1 kali kali 39510 Dec  3 13:30 .zsh_history
+-rw-r--r--  1 kali kali 10882 Jun 16 10:30 .zshrc
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.6  26964 13724 ?        Ss   Dec02   0:34 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    Dec02   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    Dec02   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-netns]
+root          13  0.0  0.0      0     0 ?        I<   Dec02   0:00 [kworker/R-mm_percpu_wq]
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+udev            871M     0  871M   0% /dev
+tmpfs           194M  1.3M  193M   1% /run
+/dev/sda1        79G   17G   58G  23% /
+tmpfs           967M  4.0K  967M   1% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           967M   48K  967M   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           194M  112K  194M   1% /run/user/1000
+none            1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       957Mi       282Mi        13Mi       889Mi       975Mi
+Swap:          953Mi       278Mi       675Mi
