@@ -1,0 +1,21 @@
+============================================================
+SYSTEM INFORMATION REPORT
+Name: Inesh Tandon | Roll No: 2601660052 | Date: Thu Dec  3 01:36:22 PM EST 2026
+============================================================
+
+[CPU INFORMATION]
+CPU Model : 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+CPU Cores : 4
+
+[MEMORY USAGE]
+Total RAM : 1.9Gi | Used RAM : 961Mi | Available : 971Mi
+
+[TOP 3 PROCESSES BY CPU USAGE]
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+kali      459516  5.8  0.1   7192  3704 pts/2    S+   13:36   0:00 bash ./ShellScripts/sysinfo.sh
+kali        1371  3.5  2.0 1877720 41040 ?       Sl   Dec02  30:40 xfwm4
+kali      456708  2.5  0.3  10712  7084 pts/2    Ss   13:32   0:06 /usr/bin/zsh
+
+============================================================
+Report generated successfully.
+============================================================
